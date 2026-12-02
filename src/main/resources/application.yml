@@ -1,12 +1,12 @@
 spring:
   datasource:
     url: jdbc:mysql://localhost:3306/banking_db
-    username: root
-    password: rashpro
+    username: ${DB_UserName}
+    password: ${DB_Password}
   security:
     user:
-      name: ra
-      password: 156
+      name: ${security_UserName}
+      password: ${security_Password}
 
   jpa:
     hibernate:
